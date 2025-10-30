@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Citizen Reporting App - Dashboard</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <header>
+        <h1>Citizen Reporting App</h1>
+        <button id="logoutBtn">Logout</button>
+    </header>
+
+    <main>
+        <section class="form-section">
+            <h2>Report an Incident</h2>
+            <form id="reportForm">
+                <select id="category" required>
+                    <option value="">Select Category</option>
+                    <option value="Accident">Accident</option>
+                    <option value="Fighting">Fighting</option>
+                    <option value="Rioting">Rioting</option>
+                    <option value="Other">Other</option>
+                </select>
+                <textarea id="description" placeholder="Describe the incident..." required></textarea>
+                <input type="file" id="image" accept="image/*">
+                <button type="button" id="getLocationBtn">📍 Get My Location</button>
+                <input type="text" id="location" placeholder="Location" readonly>
+                <button type="submit">Submit Report</button>
+            </form>
+        </section>
+
+        <section class="reports-section">
+            <h2>All Incidents</h2>
+            <div id="reportsContainer"></div>
+        </section>
+    </main>
+
+    <footer>
+        <p>© 2025 Citizen Reporting App</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
